@@ -1,7 +1,7 @@
 ## The Lab
 
 * This lab involves breaking into a Kali system, but modifying the root user's password, the steps follow below.
-<be> </br>
+<br> </br>
 * To complete this lab, we'll be entering single-user mode.
 * Begin by restarting the system, and hitting the spacebar as the system powers up. This should open a menu with 2 options. 
 * Select the top option, ``KALI GNU/Linux`` by pressing ``E``.
