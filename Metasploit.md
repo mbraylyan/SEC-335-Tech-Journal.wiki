@@ -21,4 +21,4 @@
 
 ## Payloads
 
-* Metasploit also requires payloads to run. Metasploit usually selects what it believes to be the most fitting payload for the exploit, but it can be manually set and adjusted with ``set payload ____``
+* Metasploit also requires payloads to run. Metasploit usually selects what it believes to be the most fitting payload for the exploit, but it can be manually set and adjusted with ``set payload``
