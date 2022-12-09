@@ -1,4 +1,4 @@
-### Notes
+## Notes
 
 * Metasploit is a powerful tool used to automatically exploit vulnerabilities based on parameters inputted by the user.
 
