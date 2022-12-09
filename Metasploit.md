@@ -17,7 +17,7 @@
   * ``LHOST`` - sets the localhost
   * ``LPORT`` - sets the listening port
 * ``exploit`` - runs the exploit with the selected parameters
-* ``sessions -i`` - displays running Metasploit sessions. Appending the session ID will allow the user to enter one of the sessions (ex ``sessions -i 1`` will enter session 1)
+* ``sessions -i`` - displays running Metasploit sessions. Appending the session ID will allow the user to enter one of the sessions (ex - ``sessions -i 1`` will enter session 1)
 
 ## Payloads
 
